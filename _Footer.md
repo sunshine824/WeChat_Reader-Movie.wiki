@@ -34,4 +34,6 @@
 
 ### 更多注意事项请查看[小程序注意事项](https://zhuanlan.zhihu.com/oldtimes)
 
+## 后续会增加分享功能，扫一扫，点赞
+
 
